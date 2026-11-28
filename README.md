@@ -53,7 +53,7 @@ See-through figures on top of the game that let every click through: band state,
 
 ### Laps and gearing
 
-How much of each lap's full-throttle time was spent in the band, the lowest and highest engine speed out of every corner, and an estimate of the lap time on the rear sprockets around the one you have fitted. The app reads the gear ratio from the telemetry, so the sprockets shown match the kart you are driving.
+How much of each lap's full-throttle time was spent in the band, the lowest and highest engine speed out of every corner, and an estimate of the lap time on the rear sprockets around the one you have fitted. The app reads the gearing from the telemetry, so it follows a change of sprocket by itself and lists your own laps on every sprocket you have tried. It also reads the setup from the game's own files and shows each change beside the laps driven after it.
 
 ![The Laps tab](screenshots/laps.png)
 
@@ -93,7 +93,8 @@ From version 0.3, the app shares telemetry with Switchback so the analysis can b
 
 **Sent while the kart is on track**
 
-- Every telemetry packet the game sends: speed, engine speed, position, pedals, steering, temperatures and lap times, with the kart, the track and the name of the setup file.
+- Every telemetry packet the game sends: speed, engine speed, position, pedals, steering, temperatures and lap times, with the kart and the track.
+- The kart's setup, from version 0.4: the name of the setup you have loaded, the settings in its file, and each change you make to it.
 - What the app worked out from it: the power curve, laps, gearing and the settings you entered, such as the weight.
 - The app's version, your operating system and a random ID made up for your installation.
 
