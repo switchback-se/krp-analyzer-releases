@@ -2,10 +2,10 @@
   <img src="screenshots/icon.png" width="96" height="96" alt="Switchback">
 </p>
 
-<h1 align="center">Switchback KRP Analyzer</h1>
+<h1 align="center">Switchback Analyzer</h1>
 
 <p align="center">
-  Telemetry for Kart Racing Pro.<br>
+  Telemetry for sim racing. Reads Kart Racing Pro today.<br>
   Your engine's power curve, whether you are in its power band, and where on the lap the time goes.
 </p>
 
@@ -20,6 +20,8 @@
 </p>
 
 ![The Live tab: in the power band, with the gap to the fastest lap](screenshots/live.png)
+
+> Until version 0.3.1 the app was called Switchback KRP Analyzer. Updating replaces the old app with the new name and keeps your settings and recordings. The screenshots below still show the old name in the top bar.
 
 ## What it does
 
