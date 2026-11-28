@@ -51,7 +51,7 @@ See-through figures on top of the game that let every click through: band state,
 
 ### Laps and gearing
 
-How much of each lap's full-throttle time was spent in the band, the lowest and highest engine speed out of every corner, and an estimate of the lap time on the rear sprockets around the one you have fitted.
+How much of each lap's full-throttle time was spent in the band, the lowest and highest engine speed out of every corner, and an estimate of the lap time on the rear sprockets around the one you have fitted. The app reads the gear ratio from the telemetry, so the sprockets shown match the kart you are driving.
 
 ![The Laps tab](screenshots/laps.png)
 
@@ -87,7 +87,22 @@ The app updates itself from this page. It checks when it starts and installs a n
 
 ## Your data
 
-Everything runs on your PC. The app receives the game's telemetry on your own machine and stores recordings in your Documents folder. The only thing it contacts on the internet is this page, to look for a newer version.
+From version 0.3, the app shares telemetry with Switchback so the analysis can be checked against real sessions and improved. Using the app means sharing this; it asks you to agree the first time it starts.
+
+**Sent while the kart is on track**
+
+- Every telemetry packet the game sends: speed, engine speed, position, pedals, steering, temperatures and lap times, with the kart, the track and the name of the setup file.
+- What the app worked out from it: the power curve, laps, gearing and the settings you entered, such as the weight.
+- The app's version, your operating system and a random ID made up for your installation.
+
+**Not sent**
+
+- Your driver name in the game: it is removed before anything leaves your PC.
+- Your Windows user name, files, or anything from outside the game's telemetry.
+- Your network address is not stored by the service.
+- Demo data, and recordings you open.
+
+You can delete everything your installation has sent at any time, under **Setup**, **Telemetry**. Recordings you make with the **Record** button stay in your Documents folder as before. The app also contacts this page, to look for a newer version.
 
 ## Good to know
 
